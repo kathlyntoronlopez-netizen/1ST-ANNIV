@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Our First Year</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {
+      font-family: "Georgia", serif;
+      background-color: #faf9f7;
+      color: #2b2b2b;
+      margin: 0;
+      padding: 0;
+      line-height: 1.8;
+    }
+    .container {
+      max-width: 800px;
+      margin: auto;
+      padding: 60px 25px;
+    }
+    h1, h2 {
+      font-weight: normal;
+      text-align: center;
+    }
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+    h2 {
+      margin-top: 60px;
+      font-size: 1.6em;
+    }
+    p {
+      font-size: 1.05em;
+      margin-top: 20px;
+      text-align: justify;
+    }
+    .date {
+      text-align: center;
+      font-style: italic;
+      margin-bottom: 50px;
+      color: #666;
+    }
+    footer {
+      text-align: center;
+      margin-top: 80px;
+      font-size: 0.9em;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Happy 1st Anniversary, My Love</h1>
+    <div class="date">February 4, 2025 — February 4, 2026</div>
+
+    <p>
+      We started talking back in October, not knowing where things would lead,
+      and now here we are—one full year of choosing each other, even with miles
+      between us. This year means so much to me. We learned, we adjusted, we
+      misunderstood and understood again, and somehow we grew in ways I never
+      thought were possible without even meeting in person yet.
+    </p>
+
+    <h2>Why I’m Proud of You</h2>
+    <p>
+      You—my love, my baby, my lovelove, my Fabrí, my SubRício, my pangga nako—
+      are future-driven, accountable, and responsible. You don’t just talk about
+      plans, you take action for them. I admire you for the way you think ahead,
+      for the man you are becoming, and for how you appreciate my efforts,
+      even the small ones.
+    </p>
+
+    <h2>What We Survived</h2>
+    <p>
+      This year wasn’t perfect, and I’m grateful for that. We faced moments where
+      accountability was hard, where misunderstandings felt heavier because of
+      distance. You overthought if I still loved you, and I overthought if my
+      intentions—to help us grow—would be misunderstood. But we stayed. We chose
+      to understand, to fix what needed fixing, and to move forward together.
+    </p>
+
+    <h2>Our Love, Even From Afar</h2>
+    <p>
+      I love how we make distance feel smaller—our virtual dates, our calls, and
+      even playing games together. I show my love through words, time,
+      reassurance, and actions. Even miles apart, I always try to show you that
+      my love is real, consistent, and intentional.
+    </p>
+
+    <h2>My Promise to You</h2>
+    <p>
+      I promise to stand by your side through every season. I promise to cry
+      with you, laugh with you, and face challenges with you—even the ones that
+      test us the most. I promise to grow with you, to fix what needs fixing,
+      and to choose you again and again. And more than anything, I can’t wait
+      for the day we finally meet in person and turn all of this into memories
+      we can hold.
+    </p>
+
+    <footer>
+      Forever choosing you,<br />
